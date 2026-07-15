@@ -1,0 +1,8 @@
+1.We need two states on for store password and second for toggle(if you want to store password as well else one is enough)
+2.Input to enter password and btn for toggle show/hide
+3.store password in normal way
+4.toggle state should be boolean
+5.for input there are two types 1. text and 2. password
+6.if toggle state is false means type is password else text now this depends on button
+7.btn calls toggle function which on click changes the toggle state which will automatically responsible for input field
+8.as per state change btn text false = "show" , true = "hide"

@@ -1,0 +1,10 @@
+1.fetching data from given link and search functionality 
+2.TODO
+3.Faq Accordion
+4.StarRating
+5.Build a Character Counter with Warning Limit
+6.Show/Hide Password
+7.Pagination
+8.DebounceRate
+9.addToCart
+10. digital clock

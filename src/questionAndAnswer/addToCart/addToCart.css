@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+h1,
+h3 {
+  color: #333;
+}
+
+div {
+  margin-bottom: 10px;
+}
+
+p {
+  display: inline-block;
+  width: 220px;
+  margin-left: 10px;
+  font-size: 18px;
+}
+
+button {
+  padding: 5px 10px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  outline: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+hr {
+  margin: 25px 0;
+}
+
+.cart-item {
+  padding: 8px;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}

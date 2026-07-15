@@ -1,0 +1,5 @@
+1.Create 2 states one for text input and other for debounce text to store
+2.store search input form text state to debounce text after 1000 ms then clear time out
+3.you can console log if you want the debounce text
+4.print the debounce text value
+5.Whenever input changes, start a timer of 1000ms because we have passed useEffect text as dependency

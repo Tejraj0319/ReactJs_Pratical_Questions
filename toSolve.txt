@@ -1,0 +1,7 @@
+Dark/Light Theme Toggle : Save theme in localStorage.
+Stopwatch : Start, Pause, Reset, Lap Time.
+Countdown Timer : User enters minutes/seconds.
+Image Slider / Carousel : Next, Previous, Auto Slide.
+Random Quote Generator : Fetch quotes from an API.
+Color Picker : Change page background dynamically.
+BMI Calculator

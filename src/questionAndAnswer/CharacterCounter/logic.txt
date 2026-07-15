@@ -1,0 +1,7 @@
+-First you need text area field
+-then you have to track char while typing so create state "text"
+-since only 100 char count allowed calculate length of text i.e text.length and if it is less than 100 then store it in state
+-here your text is your "value"
+-now since you are tracking count of text so when count goes beyond 100 it will not store in state
+-for warning add condition if text.length > 80 show warning message
+-for live count of text just text.length out of 100

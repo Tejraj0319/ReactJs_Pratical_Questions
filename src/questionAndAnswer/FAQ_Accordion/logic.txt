@@ -1,0 +1,7 @@
+we have to show ans based on particular question id
+so log first all questions and answers and create a toggleFunction and pass the faq.id as parameter
+create state to store id of selected question with default value null
+in toggleFunction check state contains the given id if not just store id in state else null
+now your state has id
+in mapping check wether state id is equal to selected faq.id or not and set "show" and "hide" arrows
+next if state id is equal to faq.id show ans
