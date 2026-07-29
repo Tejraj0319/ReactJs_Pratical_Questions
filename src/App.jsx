@@ -1,4 +1,6 @@
 import React from "react";
+
+import RandomQuoteGenerator from "./questionAndAnswer/Random Quote Generator/RandomQuoteGenerator";
 // import StarRating from "./questionAndAnswer/StarRating/StarRating";
 // import AddToCart from "./questionAndAnswer/addToCart/addToCart";
 // import FetchingData from "./questionAndAnswer/FetchingData/FetchingData";
@@ -8,7 +10,7 @@ import React from "react";
 // import FaqAccordion from "./questionAndAnswer/FAQ_Accordion/FaqAccordion";
 // import Todo from "./questionAndAnswer/Todo/Todo";
 // import Pagination from "./questionAndAnswer/Pagination/Pagination";
-import DigitalClock from "./questionAndAnswer/DigitalClock/DigitalClock";
+// import DigitalClock from "./questionAndAnswer/DigitalClock/DigitalClock";
 
 const App = () => {
   return (
@@ -22,7 +24,8 @@ const App = () => {
       {/* <DebounceRate /> */}
       {/* <AddToCart /> */}
       {/* <StarRating /> */}
-      <DigitalClock />
+      {/* <DigitalClock /> */}
+      <RandomQuoteGenerator/>
     </div>
   );
 };

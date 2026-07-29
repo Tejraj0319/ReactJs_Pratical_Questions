@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #708afd, #764ba2);
+}
+
+.quote-card {
+  width: 450px;
+  padding: 40px;
+  background: white;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.quote-card h1 {
+  margin-bottom: 25px;
+  color: #333;
+}
+
+.quote {
+  font-size: 24px;
+  font-style: italic;
+  line-height: 1.5;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.author {
+  font-size: 18px;
+  font-weight: bold;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #667eea;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #764ba2;
+  transform: scale(1.05);
+}
+
+.loading {
+  font-size: 20px;
+  color: gray;
+}
+
+.error {
+  color: red;
+  margin-bottom: 15px;
+}
